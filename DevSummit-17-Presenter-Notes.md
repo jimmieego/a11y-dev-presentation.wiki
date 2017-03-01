@@ -20,8 +20,8 @@
 |18 - Offscreen elements | Tao |  |
 |19 - Test focus | Tao |  |
 |20 - Manage focus | Tao |  |
-|21 - Focus management example | Tao | Demo here |
-|22 - Keyboard traps | Tao | Demo here |
+|21 - Focus management example | Tao | Demo: keyboard focus moves when pressing arrow keys. |
+|22 - Keyboard traps | Tao | Demo here: keyboard focus stays in dialog.|
 |23 - Semantic HTML | Tao |  |
 |24 - Accessibility tree | Tao |  |
 |24/1 - Microsoft Edge's accessibility tree view | Tao |  |
@@ -41,7 +41,7 @@
 |31 - ARIA attributes | Tao |  |
 |32 - An ARIA example | Tao | [Demo](http://codepen.io/jimmieego/pen/dvGJbJ). Should use `<input>` if possible. |
 |32/1 - An ARIA example | Tao | [Demo](http://codepen.io/jimmieego/pen/dvGJbJ) |
-|33 - Roles | Tao | [Demo](http://heaths-org.mapsdevext.arcgis.com/home/item.html?id=84539dfd9a6e4a2a80821e7ff193b343) |
+|33 - Roles | Tao | [Demo](http://heaths-org.mapsdevext.arcgis.com/home/item.html?id=84539dfd9a6e4a2a80821e7ff193b343): show VoiceOver rotor. |
 |33/1 - Roles | Tao |  |
 |34 - Properties - Labels | Tao |  |
 |34/1 - Properties - Labels | Tao |  |
@@ -50,7 +50,7 @@
 |35/2 - Relationships | Tao |  |
 |36 - Hide elements | Tao |  |
 |36/1 - Hide elements | Tao |  |
-|36/2 - aria-hidden | Tao | [Demo](http://codepen.io/jimmieego/pen/evJVLQ) |
+|36/2 - aria-hidden | Tao | [Demo](http://codepen.io/jimmieego/pen/evJVLQ): explain that the logo is hidden from screen readers |
 |37 - Update elements | Tao | Kelly to Demo? |
 |38 - ARIA best practices | Tao |  |
 |38/1 - ARIA best practices | Tao |  |
@@ -58,7 +58,7 @@
 |38/3 - ARIA best practices | Tao |  |
 |39 - Create Accessible Web Components | **Kelly** | |
 |40 - ARIA Design Patterns | Kelly |  |
-|41 - Accessible Map | Kelly | Accessibility feature in Google Maps is useful for simple maps. It is still a challenge to make accessible maps with large amount of features. Consider providing search functionalities.| 
+|41 - Accessible Map | Kelly | Accessibility feature in Google Maps is useful for simple maps. It is still a challenge to make accessible maps with a large number of features. Consider providing search functionalities.| 
 |42 - Demo | Kelly | Demo? |
 |43 - Automated Testing | Kelly | |
 |44 - A11Y command-line tool | Kelly | |
