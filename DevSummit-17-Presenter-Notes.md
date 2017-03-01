@@ -29,8 +29,8 @@
 |24/3 - Accessibility tree graph | Tao |  |
 |24/4 - Accessibility tree | Tao |  |
 |25 - Semantics in native HTML | Tao |  |
-|25/1 - Example `<a>` | **Kelly** | [Demo](http://codepen.io/jimmieego/pen/yMePRB): Show accessibility properties |
-|25/2 - Example `checkbox` | **Kelly** | [Demo](http://codepen.io/jimmieego/pen/yMePRB): Show accessibility properties  |
+|25/1 - Example `<a>` | Tao | [Demo](http://codepen.io/jimmieego/pen/yMePRB): Show accessibility properties |
+|25/2 - Example `checkbox` | Tao | [Demo](http://codepen.io/jimmieego/pen/yMePRB): Show accessibility properties  |
 |26 - Keyboard | Tao |  |
 |27 - Neutral semantics | Tao |  |
 |27/1 - Neutral semantics | Tao |  |
