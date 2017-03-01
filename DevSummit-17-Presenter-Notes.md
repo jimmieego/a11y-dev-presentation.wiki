@@ -21,7 +21,7 @@
 |19 - Test focus | Tao |  |
 |20 - Manage focus | Tao |  |
 |21 - Focus management example | Tao | Demo: keyboard focus moves when pressing arrow keys. |
-|22 - Keyboard traps | Tao | Demo here: keyboard focus stays in dialog.|
+|22 - Keyboard traps | Tao | Demo: keyboard focus stays in dialog.|
 |23 - Semantic HTML | Tao |  |
 |24 - Accessibility tree | Tao |  |
 |24/1 - Microsoft Edge's accessibility tree view | Tao |  |
