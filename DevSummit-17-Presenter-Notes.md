@@ -15,4 +15,9 @@
 |13 - Knowledge and Techniques | Tao |  |
 |14 - Focus | Tao |  |
 |15 - Focus Introduction | Tao |  |
-|16 - Focusable elements | Tao | Demo: VoiceOver interacts with non-focusable elements |
+|16 - Focusable elements | Tao | [Demo](http://codepen.io/jimmieego/pen/RprZdz): VoiceOver interacts with non-focusable elements |
+|17 - Tab order matters | Tao |  |
+|18 - Offscreen elements | Tao |  |
+|19 - Test focus | Tao |  |
+|20 - Manage focus | Tao |  |
+|21 - Focus management example | Tao | Demo here |
