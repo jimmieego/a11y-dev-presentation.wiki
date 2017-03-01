@@ -1,6 +1,6 @@
 | Slide # | Presenter | Notes |
 |:---------|-------|---------|
-|1 - Agenda | Kelly | |
+|1 - Agenda | **Kelly** | |
 |2 - Diversity of Users | Kelly | |
 |3 - Forms of Disability | Kelly | |
 |4 - Visual | Kelly | |
@@ -12,7 +12,7 @@
 |10 - Section 508 | Kelly | Moving forward we should follow WCAG 2.0 success criteria. W3C is working on a WCAG 2.1 draft. |
 |11 - Overview of WCAG 2.0 | Kelly |  |
 |12 - Level of Conformance | Kelly |  |
-|13 - Knowledge and Techniques | Tao |  |
+|13 - Knowledge and Techniques | **Tao** |  |
 |14 - Focus | Tao |  |
 |15 - Focus Introduction | Tao |  |
 |16 - Focusable elements | Tao | [Demo](http://codepen.io/jimmieego/pen/RprZdz): VoiceOver interacts with non-focusable elements |
@@ -21,3 +21,28 @@
 |19 - Test focus | Tao |  |
 |20 - Manage focus | Tao |  |
 |21 - Focus management example | Tao | Demo here |
+|22 - Keyboard traps | Tao | Demo here |
+|23 - Semantic HTML | Tao |  |
+|24 - Accessibility tree | Tao |  |
+|24/1 - Microsoft Edge's accessibility tree view | Tao |  |
+|24/2 - Chrome Canary's accessibility tree view | Tao |  |
+|24/3 - Accessibility tree graph | Tao |  |
+|24/4 - Accessibility tree | Tao |  |
+|25 - Semantics in native HTML | Tao |  |
+|25/1 - Example `<a>` | **Kelly** | [Demo](http://codepen.io/jimmieego/pen/yMePRB): Show accessibility properties |
+|25/2 - Example `checkbox` | **Kelly** | [Demo](http://codepen.io/jimmieego/pen/yMePRB): Show accessibility properties  |
+|26 - Keyboard | Tao |  |
+|27 - Neutral semantics | Tao |  |
+|27/1 - Neutral semantics | Tao |  |
+|28 - WAI-ARIA | Tao |  |
+|29 - Why need ARIA | Tao |  |
+|30 - What is WAI-ARIA | Tao |  |
+|30/1 - What is WAI-ARIA | Tao |  |
+|31 - ARIA attributes | Tao |  |
+|32 - An ARIA example | Tao | [Demo](http://codepen.io/jimmieego/pen/dvGJbJ) |
+|32/1 - An ARIA example | Tao | [Demo](http://codepen.io/jimmieego/pen/dvGJbJ) |
+|33 - Roles | Tao |  |
+|33/1 - Roles | Tao |  |
+|34 - Properties - Labels | Tao |  |
+|34/1 - Properties - Labels | Tao |  |
+|35 - Relationships | Tao |  |
