@@ -40,7 +40,7 @@
 |30/1 - What is WAI-ARIA | Tao |  |
 |31 - ARIA attributes | Tao |  |
 |32 - An ARIA example | Tao | [Demo](http://codepen.io/jimmieego/pen/dvGJbJ). Should use `<input>` if possible. |
-|32/1 - An ARIA example | Tao | [Demo](http://codepen.io/jimmieego/pen/dvGJbJ) |
+|32/1 - An ARIA example | Tao | [Demo](http://codepen.io/jimmieego/pen/dvGJbJ). Use VoiceOver and tab to the checkbox. |
 |33 - Roles | Tao | [Demo](http://heaths-org.mapsdevext.arcgis.com/home/item.html?id=84539dfd9a6e4a2a80821e7ff193b343): show VoiceOver rotor. |
 |33/1 - Roles | Tao |  |
 |34 - Properties - Labels | Tao |  |
