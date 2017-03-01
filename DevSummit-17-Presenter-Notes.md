@@ -51,7 +51,7 @@
 |36 - Hide elements | Tao |  |
 |36/1 - Hide elements | Tao |  |
 |36/2 - aria-hidden | Tao | [Demo](http://codepen.io/jimmieego/pen/evJVLQ) |
-|37 - Update elements | Tao | Demo? |
+|37 - Update elements | Tao | Kelly to Demo? |
 |38 - ARIA best practices | Tao |  |
 |38/1 - ARIA best practices | Tao |  |
 |38/2 - ARIA best practices | Tao |  |  
