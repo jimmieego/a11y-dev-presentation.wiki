@@ -10,3 +10,9 @@
 |8 - Benefits of Accessibility | Kelly | |
 |9 - Section 508 and WCAG | Kelly | |
 |10 - Section 508 | Kelly | Moving forward we should follow WCAG 2.0 success criteria. W3C is working on a WCAG 2.1 draft. |
+|11 - Overview of WCAG 2.0 | Kelly |  |
+|12 - Level of Conformance | Kelly |  |
+|13 - Knowledge and Techniques | Tao |  |
+|14 - Focus | Tao |  |
+|15 - Focus Introduction | Tao |  |
+|16 - Focusable elements | Tao | Demo: VoiceOver interacts with non-focusable elements |
