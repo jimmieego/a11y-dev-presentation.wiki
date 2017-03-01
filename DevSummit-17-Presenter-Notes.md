@@ -41,8 +41,8 @@
 |31 - ARIA attributes | Tao |  |
 |32 - An ARIA example | Tao | [Demo](http://codepen.io/jimmieego/pen/dvGJbJ). Should use `<input>` if possible. |
 |32/1 - An ARIA example | Tao | [Demo](http://codepen.io/jimmieego/pen/dvGJbJ) |
-|33 - Roles | Tao |  |
-|33/1 - Roles | Tao | [Demo](http://heaths-org.mapsdevext.arcgis.com/home/item.html?id=84539dfd9a6e4a2a80821e7ff193b343) |
+|33 - Roles | Tao | [Demo](http://heaths-org.mapsdevext.arcgis.com/home/item.html?id=84539dfd9a6e4a2a80821e7ff193b343) |
+|33/1 - Roles | Tao |  |
 |34 - Properties - Labels | Tao |  |
 |34/1 - Properties - Labels | Tao |  |
 |35 - Relationships | Tao |  |
