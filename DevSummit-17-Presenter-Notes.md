@@ -46,3 +46,24 @@
 |34 - Properties - Labels | Tao |  |
 |34/1 - Properties - Labels | Tao |  |
 |35 - Relationships | Tao |  |
+|35/1 - Relationships | Tao |  |
+|35/2 - Relationships | Tao |  |
+|36 - Hide elements | Tao |  |
+|36/1 - Hide elements | Tao |  |
+|36/2 - aria-hidden | Tao | [Demo](http://codepen.io/jimmieego/pen/evJVLQ) |
+|37 - Update elements | Tao |  |
+|38 - ARIA best practices | Tao |  |
+|38/1 - ARIA best practices | Tao |  |
+|38/2 - ARIA best practices | Tao |  |  
+|38/3 - ARIA best practices | Tao |  |
+|39 - Create Accessible Web Components | **Kelly** | |
+|40 - ARIA Design Patterns | Kelly |  |
+|41 - Accessible Map | Kelly | Accessibility feature in Google Maps is useful for simple maps. It is still a challenge to make accessible maps with large amount of features. Consider providing search functionalities.| 
+|42 - Demo | Kelly | |
+|43 - Automated Testing | Kelly | |
+|44 - A11Y command-line tool | Kelly | |
+|45 - A11Y module usage | Kelly | |
+|45/1 - A11Y module usage | Kelly | |
+|46 - axe-core | Kelly | There is a Chrome extension based on axe-core. |
+|47 - Resources | Kelly |  |
+|48 - Survey | Kelly |  |
