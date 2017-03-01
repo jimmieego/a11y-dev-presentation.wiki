@@ -59,7 +59,7 @@
 |39 - Create Accessible Web Components | **Kelly** | |
 |40 - ARIA Design Patterns | Kelly |  |
 |41 - Accessible Map | Kelly | Accessibility feature in Google Maps is useful for simple maps. It is still a challenge to make accessible maps with large amount of features. Consider providing search functionalities.| 
-|42 - Demo | Kelly | |
+|42 - Demo | Kelly | Demo |
 |43 - Automated Testing | Kelly | |
 |44 - A11Y command-line tool | Kelly | |
 |45 - A11Y module usage | Kelly | |
